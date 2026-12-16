@@ -25,28 +25,27 @@ de privilegios, acompañado de capturas del laboratorio.
 
 ## Máquinas resueltas
 
-
-
 | Máquina | Sistema | Dificultad | Técnicas principales |
 |---|---|---|---|
 | [Alien](./Alien/) | Linux | 🟢 Fácil | Samba, SMB, sudo |
-| [AnonymousPenguin](./AnonymousPenguin/) | Linux | — | FTP anónimo, File Upload, PHP |
+| [AnonymousPenguin](./AnonymousPenguin/) | Linux | 🟢 Fácil | FTP anónimo, File Upload, PHP |
 | [Chocolatefire](./Chocolatefire/) | Linux | 🟠 Media | Openfire, XMPP |
-| [Chocolatelovers](./Chocolatelovers/) | Linux | — | Nibbleblog, File Upload, RCE |
-| [Dance-samba](./Dance-samba/) | Linux | 🟠 Media | Samba, SSH, permisos sudo |
+| [Chocolatelovers](./Chocolatelovers/) | Linux | 🟢 Fácil | Nibbleblog, File Upload, RCE |
+| [Dance-samba](./Dance-samba/) | Linux | 🟠 Media | Samba, SSH, sudo |
 | [Domain](./Domain/) | Linux | 🟠 Media | Samba, SUID |
-| [Escolares](./Escolares/) | Linux | — | WordPress, WPScan, CUPP, AWK |
-| [FindYourStyle](./FindYourStyle/) | Linux | — | Seguridad web |
+| [Escolares](./Escolares/) | Linux | 🟢 Fácil | WordPress, WPScan, CUPP, AWK |
+| [FindYourStyle](./FindYourStyle/) | Linux | 🟢 Fácil | Seguridad web |
 | [Hackpenguin](./Hackpenguin/) | Linux | 🟠 Media | Esteganografía, KeePass, SUID |
-| [Inclusion](./Inclusion/) | Linux | — | Seguridad web |
-| [Library](./Library/) | Linux | — | Hydra, Python Library Hijacking |
-| [Mirame](./Mirame/) | Linux | — | SQL Injection, SQLmap |
-| [Pequeñas Mentirosas](./Peque%C3%B1as%20Mentirosas/) | Linux | — | Hydra, SSH, Python |
+| [Inclusion](./Inclusion/) | Linux | 🟠 Media | Seguridad web |
+| [Library](./Library/) | Linux | 🟢 Fácil | Hydra, Python Library Hijacking |
+| [Mirame](./Mirame/) | Linux | 🟢 Fácil | SQL Injection, SQLmap |
+| [Pequeñas Mentirosas](./Peque%C3%B1as%20Mentirosas/) | Linux | 🟢 Fácil | Hydra, SSH, Python |
 | [Pinguinazo](./Pinguinazo/) | Linux | 🟢 Fácil | HTML Injection, SSTI, Flask, Java |
-| [Psycho](./Psycho/) | Linux | — | LFI, SSH, Wfuzz |
-| [SecretJenkins](./SecretJenkins/) | Linux | — | Jenkins, LFI, Python Library Hijacking |
+| [Psycho](./Psycho/) | Linux | 🟢 Fácil | LFI, SSH, Wfuzz |
+| [SecretJenkins](./SecretJenkins/) | Linux | 🟢 Fácil | Jenkins, LFI, Python Library Hijacking |
 | [Walcking CMS](./Walcking%20CMS%20/) | Linux | 🟢 Fácil | WordPress, WPScan, SUID |
 | [Whoiam](./Whoiam/) | Linux | 🟢 Fácil | WordPress, Command Injection, sudo |
+
 
 ## Competencias técnicas
 
